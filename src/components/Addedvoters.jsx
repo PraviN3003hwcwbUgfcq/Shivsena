@@ -566,7 +566,7 @@
 
 import React, { useEffect, useState } from "react";
 
-const AddedVoters = ({ token }) => {
+const Addedvoters = ({ token }) => {
   const [voters, setVoters] = useState([]);
   const [page, setPage] = useState(1);
   const [limit] = useState(10);
@@ -742,7 +742,7 @@ const AddedVoters = ({ token }) => {
   );
 };
 
-export default AddedVoters;
+export default Addedvoters;
 
 
 
